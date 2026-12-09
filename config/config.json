@@ -1,0 +1,16 @@
+{
+  "build": "utmk-8a4c26",
+  "stack": [
+    "javascript",
+    "csharp",
+    "rust",
+    "php"
+  ],
+  "flags": {
+    "core": false,
+    "utils": false,
+    "misc": false
+  },
+  "revision": 394,
+  "rev": "qbfx-c029"
+}
