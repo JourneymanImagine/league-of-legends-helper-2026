@@ -1,0 +1,7 @@
+# utmk-8a4c26
+obj/
+composer.lock
+coverage/
+*.log
+*.user
+# 86c7-274c
